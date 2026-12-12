@@ -1,0 +1,9 @@
+{
+  "version": "1.4.1",
+  "apk": "https://github.com/fater2/dakhli-releases/releases/download/v1.4.1/dakhli-1.4.1.apk",
+  "page": "https://github.com/fater2/dakhli-releases/releases/tag/v1.4.1",
+  "notes": {
+    "en": "• Smaller download (about 46 MB)\n• Faster, more reliable update check\n• History shows each partition's icon",
+    "ar": "• حجم أصغر للتحميل (حوالي 46 ميغابايت)\n• فحص التحديثات أسرع وأوثق\n• السجل يُظهر أيقونة كل قسم"
+  }
+}
