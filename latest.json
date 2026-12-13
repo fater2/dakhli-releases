@@ -1,9 +1,9 @@
 {
-  "version": "1.4.1",
-  "apk": "https://github.com/fater2/dakhli-releases/releases/download/v1.4.1/dakhli-1.4.1.apk",
-  "page": "https://github.com/fater2/dakhli-releases/releases/tag/v1.4.1",
+  "version": "1.4.2",
+  "apk": "https://github.com/fater2/dakhli-releases/releases/download/v1.4.2/dakhli-1.4.2.apk",
+  "page": "https://github.com/fater2/dakhli-releases/releases/tag/v1.4.2",
   "notes": {
-    "en": "• Smaller download (about 46 MB)\n• Faster, more reliable update check\n• History shows each partition's icon",
-    "ar": "• حجم أصغر للتحميل (حوالي 46 ميغابايت)\n• فحص التحديثات أسرع وأوثق\n• السجل يُظهر أيقونة كل قسم"
+    "en": "• Debts: People list, each person's history, payments added to income\n• Debts keep the exchange rate of their day\n• 13 more currencies\n• If an update download is stuck, download it in the browser",
+    "ar": "• الديون: قائمة الأشخاص وسجل كل شخص، وإضافة الدفعات إلى الدخل\n• الديون تحتفظ بسعر الصرف في يومها\n• 13 عملة جديدة\n• إذا توقف تنزيل التحديث، نزّله عبر المتصفح"
   }
 }
